@@ -1,0 +1,79 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: inherit;
+  gap: 12px;
+  width: 350px;
+  padding: 25px 20px;
+  background-color:lightgoldenrodyellow;
+  border-radius: 10px;
+}
+
+.form input,select {
+  height: 38px;
+  padding: 0px 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+span {
+  color: red;
+}
+
+.btn-container button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-success {
+  background-color: green;
+  color: white;
+}
+
+.btn-danger {
+  margin-left: 10px;
+  background-color: orangered;
+  color: white;
+}
+
+.btn-warning {
+  background-color: yellow;
+  color: black;
+}
+
+table, tr, thead, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 10px;
+}
+
+thead {
+  background-color:lightblue;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+th button {
+  background: none;
+	color: inherit;
+	border: none;
+	padding: 0;
+	font: inherit;
+	cursor: pointer;
+	outline: inherit;
+}
